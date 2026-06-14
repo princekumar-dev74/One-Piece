@@ -8,79 +8,103 @@
 </head>
 <body>
 
-    <div id="ocean-bg"></div>
+    <div id="cinema-container">
+        <!-- ADD YOUR FAV. BACKGROUND VIDEO HERE -->
+        <video id="bg-video" src="onepiece.mp4" loop muted playsinline></video>
+        <div class="caustics"></div>
+        <div class="sunbeams"></div>
+        <div class="volumetric-fog"></div>
+    </div>
 
+    <div id="logo-stage">
+        <div class="frame-line" id="frame-top"></div>
+        <div class="frame-line" id="frame-bottom"></div>
 
-    <div id="light-rays-container"></div>
+        <div id="jp-subtitle">
+            <span class="jp-char">ワ</span>
+            <span class="jp-char">ン</span>
+            <span class="jp-char">ピ</span>
+            <span class="jp-char">ー</span>
+            <span class="jp-char">ス</span>
+        </div>
 
-    <div id="main-container">
-        <div id="stage">
-
-            <div class="frame-line" id="frame-top"></div>
-            <div class="frame-line" id="frame-bottom"></div>
-
-            <div id="japanese-subtitle">ワンピース</div>
-
-            <div id="skull-group">
-                <div class="glow-trace"></div>
-                <div class="o-ring"></div>
+        <div class="word-container">
+            <div id="glyph-o-group">
+                <div class="o-ring-base"></div>
+                <div class="bone-structure" id="bone-diagonal-1"></div>
+                <div class="bone-structure" id="bone-diagonal-2"></div>
                 <div class="skull-face">
                     <div class="skull-eye eye-left"></div>
                     <div class="skull-eye eye-right"></div>
                     <div class="skull-nose"></div>
                     <div class="skull-jaw">
-                        <div class="tooth"></div>
-                        <div class="tooth"></div>
-                        <div class="tooth"></div>
-                        <div class="tooth"></div>
-                        <div class="tooth"></div>
+                        <div class="tooth-line"></div>
+                        <div class="tooth-line"></div>
+                        <div class="tooth-line"></div>
+                        <div class="tooth-line"></div>
+                        <div class="tooth-line"></div>
                     </div>
                 </div>
-                <div id="straw-hat">
+                <div class="straw-hat-container">
                     <div class="hat-crown"></div>
                     <div class="hat-ribbon"></div>
                     <div class="hat-brim"></div>
                 </div>
-                <div id="bone-1" class="bone"></div>
-                <div id="bone-2" class="bone"></div>
+                <div class="energy-trace"></div>
             </div>
 
-            <div class="letter" data-letter="N">N</div>
-
-            <div class="letter" data-letter="E">E</div>
-
-
-            <div class="letter" data-letter="P">P</div>
-
-
-            <div id="luffy-silhouette">
-                <div class="glow-trace"></div>
-                <div class="luffy-body"></div>
+            <div class="glyph-block">
+                <div class="energy-trace"></div>
+                <div class="core-serif-text kinetic-node" data-text="N">N
+                    <div class="inner-bevel" data-text="N"></div>
+                    <div class="shimmer-overlay" data-text="N"></div>
+                </div>
             </div>
 
-
-            <div class="letter" data-letter="E">E</div>
-
-
-            <div class="letter" data-letter="C">C</div>
-
-
-            <div class="letter" data-letter="E">E</div>
-
-
-            <div id="rope-container">
-                <div class="rope" id="rope-1"></div>
-                <div class="rope" id="rope-2"></div>
-                <div class="rope" id="rope-3"></div>
-                <div class="rope" id="rope-4"></div>
-                <div class="rope-terminal"></div>
+            <div class="glyph-block">
+                <div class="energy-trace"></div>
+                <div class="core-serif-text kinetic-node" data-text="E">E
+                    <div class="inner-bevel" data-text="E"></div>
+                    <div class="shimmer-overlay" data-text="E"></div>
+                </div>
             </div>
 
-            <div id="arrow-container">
-                <div class="arrow-shaft"></div>
-                <div class="arrow-head"></div>
-                <div class="arrow-barb" id="barb-1"></div>
-                <div class="arrow-barb" id="barb-2"></div>
+            <div class="glyph-block">
+                <div class="energy-trace"></div>
+                <div class="core-serif-text kinetic-node" data-text="P">P
+                    <div class="inner-bevel" data-text="P"></div>
+                    <div class="shimmer-overlay" data-text="P"></div>
+                </div>
+            </div>
+
+            <div class="luffy-i-block">
+                <div id="glyph-i-silhouette">
+                    <div class="luffy-shape"></div>
+                </div>
+            </div>
+
+            <div class="glyph-block">
+                <div class="energy-trace"></div>
+                <div class="core-serif-text kinetic-node" data-text="E">E
+                    <div class="inner-bevel" data-text="E"></div>
+                    <div class="shimmer-overlay" data-text="E"></div>
+                </div>
+            </div>
+
+            <div class="glyph-block">
+                <div class="energy-trace"></div>
+                <div class="core-serif-text kinetic-node" data-text="C">C
+                    <div class="inner-bevel" data-text="C"></div>
+                    <div class="shimmer-overlay" data-text="C"></div>
+                </div>
+            </div>
+
+            <div class="glyph-block">
+                <div class="energy-trace"></div>
+                <div class="core-serif-text kinetic-node" data-text="E">E
+                    <div class="inner-bevel" data-text="E"></div>
+                    <div class="shimmer-overlay" data-text="E"></div>
+                </div>
             </div>
         </div>
     </div>
